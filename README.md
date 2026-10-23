@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-1F2937)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-8D1E2D)](https://modelcontextprotocol.io)
 [![Tests](https://github.com/malkawi06/After-Effects-mcp-pro/actions/workflows/test.yml/badge.svg)](https://github.com/malkawi06/After-Effects-mcp-pro/actions/workflows/test.yml)
+[![M8ven Trust](https://m8ven.ai/badge/mcp/malkawi06/after-effects-mcp-pro)](https://m8ven.ai/mcp/malkawi06/after-effects-mcp-pro?s=readme)
 
 **Claude works inside Adobe After Effects like a senior motion designer: it builds, watches its own output, fixes what fails, and renders.**
 

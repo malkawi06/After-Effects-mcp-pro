@@ -466,11 +466,20 @@ const server = new McpServer({ name: "after-effects-claude-bridge", version: SER
   }); }
 // Behaviour hints for the client (MCP tool annotations): read-only, destructive (can overwrite/delete), network.
 const ANN = {
-  ae_status: { readOnlyHint: true }, ae_inspect: { readOnlyHint: true }, ae_preview: { readOnlyHint: true },
-  ae_review: { readOnlyHint: true }, ae_guide: { readOnlyHint: true }, ae_render_status: { readOnlyHint: false, destructiveHint: false },
-  ae_run_jsx: { destructiveHint: true }, ae_checkpoint: { destructiveHint: true }, ae_render: { destructiveHint: true },
-  ae_memory: { destructiveHint: true }, ae_music: { destructiveHint: true, openWorldHint: true }, ae_fonts: { destructiveHint: false, openWorldHint: true },
-  ae_reference: { destructiveHint: false }, ae_tts: { destructiveHint: false },
+  ae_status: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+  ae_inspect: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+  ae_preview: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+  ae_review: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+  ae_guide: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+  ae_render_status: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+  ae_run_jsx: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: false },
+  ae_checkpoint: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: false },
+  ae_render: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: false },
+  ae_memory: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: false },
+  ae_music: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: true },
+  ae_fonts: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
+  ae_reference: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
+  ae_tts: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
 };
 
 server.registerTool("ae_status", {

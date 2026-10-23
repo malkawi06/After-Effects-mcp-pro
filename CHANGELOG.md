@@ -2,7 +2,7 @@
 
 ## 1.6.0
 Project:
-- Install for Claude Code (`claude mcp add`) and any MCP client, CI on every push with a live badge, CONTRIBUTING, SECURITY policy, issue and pull request templates, rebuilt `install/after-effects-mcp-pro.mcpb`.
+- Install for Claude Code (`claude mcp add`) and any MCP client, CI on every push with a live badge, CONTRIBUTING, SECURITY policy, M8ven trust badge, all four MCP behaviour hints on every tool, issue and pull request templates, rebuilt `install/after-effects-mcp-pro.mcpb`.
 Security:
 - Raw ExtendScript (`ae_run_jsx`) is off by default in the panel; the user turns it on explicitly.
 - Render and output paths must be inside `Documents/AE-Claude`; other files are never overwritten.
