@@ -78,6 +78,23 @@ Then add this to your client's MCP config:
 ```
 </details>
 
+### Claude Code and other MCP clients
+
+Needs Node.js 18 or later.
+
+```sh
+cd After-Effects-mcp-pro/server
+npm ci
+npm run build
+claude mcp add after-effects -- node "$PWD/dist/server/index.js"
+```
+
+For other clients, add this to their MCP config (use your full path):
+
+```json
+{ "mcpServers": { "after-effects": { "command": "node", "args": ["C:/path/to/After-Effects-mcp-pro/server/dist/server/index.js"] } } }
+```
+
 ## 5. Run it
 
 1. **Open After Effects.** The bridge starts automatically in the background.

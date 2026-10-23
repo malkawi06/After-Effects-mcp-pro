@@ -3,7 +3,7 @@
 [![Version](https://img.shields.io/badge/version-1.6.0-FF5A1F)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1F2937)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-8D1E2D)](https://modelcontextprotocol.io)
-[![Tests](https://img.shields.io/badge/tests-78%20passing-007A3D)](server/test)
+[![Tests](https://github.com/malkawi06/After-Effects-mcp-pro/actions/workflows/test.yml/badge.svg)](https://github.com/malkawi06/After-Effects-mcp-pro/actions/workflows/test.yml)
 
 **Claude works inside Adobe After Effects like a senior motion designer: it builds, watches its own output, fixes what fails, and renders.**
 
@@ -146,7 +146,7 @@ How it stays lean:
 
 > 📘 **Full step-by-step guide, daily usage and troubleshooting: [docs/SETUP.md](docs/SETUP.md)**
 
-**Requirements:** After Effects 2022 or later (tested on 2026 / 26.3), Claude Desktop, and Windows 10/11. macOS support is written but untested.
+**Requirements:** After Effects 2022 or later (tested on 2026 / 26.3), Claude Desktop or Claude Code (or any MCP client), and Windows 10/11. macOS support is written but untested.
 
 1. **Panel**: clone the repo (`git clone https://github.com/malkawi06/After-Effects-mcp-pro`), then run:
    * Windows: `powershell -ExecutionPolicy Bypass -File install\install-windows.ps1`
@@ -155,6 +155,12 @@ How it stays lean:
    The installer copies the panel to your user CEP extensions folder and enables `PlayerDebugMode`, which unsigned panels need.
 2. **After Effects**: go to Preferences → Scripting & Expressions and tick **Allow Scripts to Write Files and Access Network**. Restart AE. Under **Window → Extensions → Claude Bridge** you should see a green dot.
 3. **Claude Desktop**: download [`after-effects-mcp-pro.mcpb`](https://github.com/malkawi06/After-Effects-mcp-pro/raw/main/install/after-effects-mcp-pro.mcpb) (in the `install` folder), then go to Settings → Extensions → Install Extension and choose it. It runs on Claude Desktop's built-in Node, so there is nothing else to install.
+   **Claude Code or any other MCP client** (needs Node.js 18+):
+   ```sh
+   cd After-Effects-mcp-pro/server && npm ci && npm run build
+   claude mcp add after-effects -- node "$PWD/dist/server/index.js"
+   ```
+   Other clients: add `{"mcpServers": {"after-effects": {"command": "node", "args": ["/full/path/to/server/dist/server/index.js"]}}}` to their MCP config.
 4. **Optional:** add [`skill/SKILL.md`](skill/SKILL.md) as a Claude skill. It holds the workflow and the senior motion-design rules for timing, easing, layout, type, colour and sound levels.
 
 ## Try it
