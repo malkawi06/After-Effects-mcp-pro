@@ -39,6 +39,52 @@ Most After Effects MCP servers expose a fixed list of commands, such as "create 
 
 *A preview of the full promo (56 s, 1080p, 60 fps), built from one prompt with this tool.*
 
+## Made with AE MCP Pro
+
+Real pieces Claude built in After Effects through this tool, for real launches and campaigns. Each preview is a 6-second muted clip from the full render.
+
+### iPad Market: launch campaign (9:16)
+
+<table>
+<tr>
+<td align="center"><img src="docs/showcase/ipad-make-your-move.webp" width="200" alt="iPad Market: Make Your Move"><br><sub><b>Make Your Move</b> · 33 s</sub></td>
+<td align="center"><img src="docs/showcase/ipad-website-comes-alive.webp" width="200" alt="iPad Market: The Website Comes Alive"><br><sub><b>The Website Comes Alive</b> · 26 s</sub></td>
+<td align="center"><img src="docs/showcase/ipad-art-of-ipad.webp" width="200" alt="iPad Market: The Art of iPad"><br><sub><b>The Art of iPad</b> · 25 s</sub></td>
+</tr>
+</table>
+
+### Ibtakir & Be The Spark (16:9)
+
+<table>
+<tr>
+<td align="center"><img src="docs/showcase/ibtakir-60s.webp" width="280" alt="Ibtakir 60 s film"><br><sub><b>Ibtakir</b> · 60 s</sub></td>
+<td align="center"><img src="docs/showcase/ibtakir-stomp.webp" width="280" alt="Ibtakir Stomp"><br><sub><b>Ibtakir Stomp</b> · 30 s</sub></td>
+<td align="center"><img src="docs/showcase/be-the-spark.webp" width="280" alt="Be The Spark"><br><sub><b>Be The Spark</b> · 30 s</sub></td>
+</tr>
+</table>
+
+### RoboCraft 2.0: daily reel series (9:16, 7 s each)
+
+<table>
+<tr>
+<td align="center"><img src="docs/showcase/robocraft-reel-1.webp" width="130" alt="Reel 1: Still online"><br><sub>Still online</sub></td>
+<td align="center"><img src="docs/showcase/robocraft-reel-2.webp" width="130" alt="Reel 2: How to join"><br><sub>How to join</sub></td>
+<td align="center"><img src="docs/showcase/robocraft-reel-3.webp" width="130" alt="Reel 3: Roadmap"><br><sub>Roadmap</sub></td>
+<td align="center"><img src="docs/showcase/robocraft-reel-4.webp" width="130" alt="Reel 4: Beat the record"><br><sub>Beat the record</sub></td>
+<td align="center"><img src="docs/showcase/robocraft-reel-5.webp" width="130" alt="Reel 5: Last day"><br><sub>Last day</sub></td>
+<td align="center"><img src="docs/showcase/robocraft-reel-6.webp" width="130" alt="Reel 6: Loading world"><br><sub>Loading world</sub></td>
+</tr>
+</table>
+
+### Motion explainers (16:9)
+
+<table>
+<tr>
+<td align="center"><img src="docs/showcase/control-the-motion.webp" width="400" alt="Control The Motion"><br><sub><b>Control The Motion</b> · 56 s, 60 fps</sub></td>
+<td align="center"><img src="docs/showcase/mars-among-us.webp" width="400" alt="Mars Among Us"><br><sub><b>Mars Among Us</b> · 30 s</sub></td>
+</tr>
+</table>
+
 ## Why people will want it
 
 - **One sentence in, a finished piece out.** Claude builds the layers, keyframes, camera and transitions inside After Effects, and you get a real project you can open and edit.

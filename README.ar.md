@@ -14,6 +14,44 @@
 
 *معاينة من الفيديو الكامل (56 ثانية، 1080p، 60 فريم)، انعمل من برومت واحد بهالأداة.*
 
+## شغل معمول بالأداة
+
+هاي مقاطع حقيقية عملها Claude جوّا After Effects بهالأداة، لإطلاقات وحملات حقيقية. كل معاينة هي 6 ثواني بدون صوت من الفيديو الكامل.
+
+**iPad Market (9:16)**
+
+<p>
+<img src="docs/showcase/ipad-make-your-move.webp" width="180" alt="Make Your Move">
+<img src="docs/showcase/ipad-website-comes-alive.webp" width="180" alt="The Website Comes Alive">
+<img src="docs/showcase/ipad-art-of-ipad.webp" width="180" alt="The Art of iPad">
+</p>
+
+**ابتكر و Be The Spark (16:9)**
+
+<p>
+<img src="docs/showcase/ibtakir-60s.webp" width="260" alt="ابتكر">
+<img src="docs/showcase/ibtakir-stomp.webp" width="260" alt="Ibtakir Stomp">
+<img src="docs/showcase/be-the-spark.webp" width="260" alt="Be The Spark">
+</p>
+
+**RoboCraft 2.0 (9:16):** سلسلة الريلز اليومية
+
+<p>
+<img src="docs/showcase/robocraft-reel-1.webp" width="120" alt="ريل 1">
+<img src="docs/showcase/robocraft-reel-2.webp" width="120" alt="ريل 2">
+<img src="docs/showcase/robocraft-reel-3.webp" width="120" alt="ريل 3">
+<img src="docs/showcase/robocraft-reel-4.webp" width="120" alt="ريل 4">
+<img src="docs/showcase/robocraft-reel-5.webp" width="120" alt="ريل 5">
+<img src="docs/showcase/robocraft-reel-6.webp" width="120" alt="ريل 6">
+</p>
+
+**فيديوهات شرح بالموشن (16:9):** Control The Motion و Mars Among Us
+
+<p>
+<img src="docs/showcase/control-the-motion.webp" width="380" alt="Control The Motion">
+<img src="docs/showcase/mars-among-us.webp" width="380" alt="Mars Among Us">
+</p>
+
 ## ليش بدك تجربها؟
 
 - **جملة وحدة بتصير فيديو كامل:** Claude بيبني الطبقات والكيفريمات والكاميرا والانتقالات جوّا After Effects، وبتحصل على مشروع حقيقي بتقدر تفتحه وتعدّل عليه.
